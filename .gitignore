@@ -1,0 +1,4 @@
+/.env
+/data/lancedb/docling.lance
+/utils/__pycache__
+__pycache__/
